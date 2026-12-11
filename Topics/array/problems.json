@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T09:43:08.822Z",
+  "updatedAt": "2026-12-11T09:43:18.782Z",
   "problems": [
     {
       "frontendId": "1512",
@@ -44,6 +44,26 @@
           "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java",
           "sha": "6ae44cfeb6d75f95c458be0ac98823679085b026",
           "lastSyncedAt": "2026-12-11T09:43:08.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1773-count-items-matching-a-rule.java",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.java",
+          "sha": "f227b56e29b6ed7442c014ec79ad616604e6e9eb",
+          "lastSyncedAt": "2026-12-11T09:43:18.782Z"
         }
       ]
     }
