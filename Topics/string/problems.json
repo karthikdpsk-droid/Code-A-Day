@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T09:42:25.788Z",
+  "updatedAt": "2026-12-11T09:43:18.782Z",
   "problems": [
     {
       "frontendId": "171",
@@ -44,6 +44,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.java",
           "sha": "284a6b0e6379d67d6b82409171f6cf5bfa53e802",
           "lastSyncedAt": "2026-12-11T09:42:25.788Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1773-count-items-matching-a-rule.java",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.java",
+          "sha": "f227b56e29b6ed7442c014ec79ad616604e6e9eb",
+          "lastSyncedAt": "2026-12-11T09:43:18.782Z"
         }
       ]
     },
