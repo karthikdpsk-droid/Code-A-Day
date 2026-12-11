@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-11T09:43:26.879Z",
+  "problems": [
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "1389-create-target-array-in-the-given-order/",
+      "readmePath": "1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1389-create-target-array-in-the-given-order.java",
+          "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java",
+          "sha": "ba8783b4e76baa429d502ee0758f2b513dcc11e9",
+          "lastSyncedAt": "2026-12-11T09:43:26.879Z"
+        }
+      ]
+    }
+  ]
+}
