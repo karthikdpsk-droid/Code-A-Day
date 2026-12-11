@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T09:44:44.881Z",
+  "updatedAt": "2026-12-11T09:45:43.617Z",
   "problems": [
     {
       "frontendId": "171",
@@ -104,6 +104,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "9e9b0a58aede8976e6da9720ff09b88d0bc98484",
           "lastSyncedAt": "2026-12-11T09:41:34.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3856",
+      "title": "Trim Trailing Vowels",
+      "slug": "trim-trailing-vowels",
+      "problemName": "3856-trim-trailing-vowels",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/trim-trailing-vowels/",
+      "folderPath": "3856-trim-trailing-vowels/",
+      "readmePath": "3856-trim-trailing-vowels/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3856-trim-trailing-vowels.java",
+          "path": "3856-trim-trailing-vowels/3856-trim-trailing-vowels.java",
+          "sha": "ea3fd6ad15c6293fad07bba26e05f109e79842c4",
+          "lastSyncedAt": "2026-12-11T09:45:43.617Z"
         }
       ]
     }
