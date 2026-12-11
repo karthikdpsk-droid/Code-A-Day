@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:44:01.032Z",
+  "updatedAt": "2026-12-11T09:44:08.477Z",
   "problems": [
     {
       "frontendId": "171",
@@ -44,6 +44,26 @@
           "path": "0263-ugly-number/0263-ugly-number.java",
           "sha": "669d7de89f7fd714544df8e91db7495af2ad0781",
           "lastSyncedAt": "2026-12-11T09:43:03.076Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "problemName": "1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "folderPath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "readmePath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.java",
+          "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.java",
+          "sha": "41c7357f1b1d5556d10ee4876c095642fce6b01a",
+          "lastSyncedAt": "2026-12-11T09:44:08.477Z"
         }
       ]
     },
