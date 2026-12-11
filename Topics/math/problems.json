@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:43:03.076Z",
+  "updatedAt": "2026-12-11T09:44:01.032Z",
   "problems": [
     {
       "frontendId": "171",
@@ -44,6 +44,26 @@
           "path": "0263-ugly-number/0263-ugly-number.java",
           "sha": "669d7de89f7fd714544df8e91db7495af2ad0781",
           "lastSyncedAt": "2026-12-11T09:43:03.076Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1295",
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "problemName": "1295-find-numbers-with-even-number-of-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+      "folderPath": "1295-find-numbers-with-even-number-of-digits/",
+      "readmePath": "1295-find-numbers-with-even-number-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1295-find-numbers-with-even-number-of-digits.java",
+          "path": "1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java",
+          "sha": "1df382f2b468baa7ebbb0758e11349900bc389f8",
+          "lastSyncedAt": "2026-12-11T09:44:01.032Z"
         }
       ]
     },
