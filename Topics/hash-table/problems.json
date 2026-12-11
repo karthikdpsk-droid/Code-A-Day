@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T09:39:35.314Z",
+  "updatedAt": "2026-12-11T09:41:34.124Z",
   "problems": [
     {
       "frontendId": "1876",
@@ -23,7 +23,7 @@
           "filename": "1876-substrings-of-size-three-with-distinct-characters.java",
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "9e9b0a58aede8976e6da9720ff09b88d0bc98484",
-          "lastSyncedAt": "2026-12-11T09:39:35.314Z"
+          "lastSyncedAt": "2026-12-11T09:41:34.124Z"
         }
       ]
     }
