@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T09:43:26.879Z",
+  "updatedAt": "2026-12-11T09:43:36.313Z",
   "problems": [
     {
       "frontendId": "1389",
@@ -84,6 +84,26 @@
           "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.java",
           "sha": "f227b56e29b6ed7442c014ec79ad616604e6e9eb",
           "lastSyncedAt": "2026-12-11T09:43:18.782Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "1929-concatenation-of-array/",
+      "readmePath": "1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "1929-concatenation-of-array/1929-concatenation-of-array.java",
+          "sha": "feb790ff8d92e50a3bbe37e7e36e7f76b74f1195",
+          "lastSyncedAt": "2026-12-11T09:43:36.313Z"
         }
       ]
     }
