@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:41:43.750Z",
+  "updatedAt": "2026-12-11T09:42:04.938Z",
   "problems": [
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0171-excel-sheet-column-number.java",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.java",
+          "sha": "934cbbf5ebf13f9c8bdeefa0ef894d78352befc9",
+          "lastSyncedAt": "2026-12-11T09:42:04.938Z"
+        }
+      ]
+    },
     {
       "frontendId": "1952",
       "title": "Three Divisors",
