@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T09:44:01.032Z",
+  "updatedAt": "2026-12-11T09:45:50.085Z",
   "problems": [
     {
       "frontendId": "1295",
@@ -144,6 +144,26 @@
           "path": "1929-concatenation-of-array/1929-concatenation-of-array.java",
           "sha": "feb790ff8d92e50a3bbe37e7e36e7f76b74f1195",
           "lastSyncedAt": "2026-12-11T09:43:36.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3852",
+      "title": "Smallest Pair With Different Frequencies",
+      "slug": "smallest-pair-with-different-frequencies",
+      "problemName": "3852-smallest-pair-with-different-frequencies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-pair-with-different-frequencies/",
+      "folderPath": "3852-smallest-pair-with-different-frequencies/",
+      "readmePath": "3852-smallest-pair-with-different-frequencies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3852-smallest-pair-with-different-frequencies.java",
+          "path": "3852-smallest-pair-with-different-frequencies/3852-smallest-pair-with-different-frequencies.java",
+          "sha": "2c59948e4159350cb502f0b24a3f6baeaa4776d9",
+          "lastSyncedAt": "2026-12-11T09:45:50.085Z"
         }
       ]
     }
