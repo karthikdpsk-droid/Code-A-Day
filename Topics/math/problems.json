@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:42:48.618Z",
+  "updatedAt": "2026-12-11T09:42:54.541Z",
   "problems": [
     {
       "frontendId": "171",
@@ -44,6 +44,26 @@
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
           "sha": "b548d9a34b3a8fccd33c44bb7f06bb4ccea11c62",
           "lastSyncedAt": "2026-12-11T09:42:38.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1486",
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "problemName": "1486-xor-operation-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "folderPath": "1486-xor-operation-in-an-array/",
+      "readmePath": "1486-xor-operation-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1486-xor-operation-in-an-array.java",
+          "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.java",
+          "sha": "e5be68758b4bf854139a8ae3462827ba7e9c0a84",
+          "lastSyncedAt": "2026-12-11T09:42:54.541Z"
         }
       ]
     },
