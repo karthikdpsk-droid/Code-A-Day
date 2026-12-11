@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:42:12.268Z",
+  "updatedAt": "2026-12-11T09:42:38.547Z",
   "problems": [
     {
       "frontendId": "171",
@@ -24,6 +24,26 @@
           "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.java",
           "sha": "934cbbf5ebf13f9c8bdeefa0ef894d78352befc9",
           "lastSyncedAt": "2026-12-11T09:42:04.938Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "sha": "b548d9a34b3a8fccd33c44bb7f06bb4ccea11c62",
+          "lastSyncedAt": "2026-12-11T09:42:38.547Z"
         }
       ]
     },
