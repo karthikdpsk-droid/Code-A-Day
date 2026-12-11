@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-11T09:41:34.124Z",
+  "updatedAt": "2026-12-11T09:42:12.268Z",
   "problems": [
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1512-number-of-good-pairs.java",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
+          "sha": "a4fab080a1edccdf3e8a7e31ee684c53e79f2ca9",
+          "lastSyncedAt": "2026-12-11T09:42:12.268Z"
+        }
+      ]
+    },
     {
       "frontendId": "1876",
       "title": "Substrings of Size Three with Distinct Characters",
