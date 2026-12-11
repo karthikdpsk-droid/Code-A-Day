@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T09:42:12.268Z",
+  "updatedAt": "2026-12-11T09:43:08.822Z",
   "problems": [
     {
       "frontendId": "1512",
@@ -24,6 +24,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "a4fab080a1edccdf3e8a7e31ee684c53e79f2ca9",
           "lastSyncedAt": "2026-12-11T09:42:12.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1572-matrix-diagonal-sum.java",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java",
+          "sha": "6ae44cfeb6d75f95c458be0ac98823679085b026",
+          "lastSyncedAt": "2026-12-11T09:43:08.822Z"
         }
       ]
     }
