@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T09:44:22.468Z",
+  "updatedAt": "2026-12-11T09:46:28.228Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0053-maximum-subarray.c",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.c",
+          "sha": "645511c35f4258e2b42cac041ce0ab99bb1e6235",
+          "lastSyncedAt": "2026-12-11T09:46:28.228Z"
+        }
+      ]
+    },
     {
       "frontendId": "509",
       "title": "Fibonacci Number",
