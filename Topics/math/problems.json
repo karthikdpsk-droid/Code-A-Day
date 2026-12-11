@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:45:26.340Z",
+  "updatedAt": "2026-12-11T09:45:38.001Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "0009-palindrome-number/",
+      "readmePath": "0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0009-palindrome-number.py",
+          "path": "0009-palindrome-number/0009-palindrome-number.py",
+          "sha": "b3ed0bd4b3a513c3fad909faa95fd59d00765cc4",
+          "lastSyncedAt": "2026-12-11T09:45:38.001Z"
+        }
+      ]
+    },
     {
       "frontendId": "171",
       "title": "Excel Sheet Column Number",
