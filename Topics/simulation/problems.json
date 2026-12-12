@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T09:45:26.340Z",
+  "updatedAt": "2026-12-12T17:37:45.345Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "0258-add-digits/0258-add-digits.java",
           "sha": "3f84714a2154b8989a0eb7dd0393e1330ed45eff",
           "lastSyncedAt": "2026-12-11T09:45:26.340Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "bb4be269dbbc5c5595acd6a548769be1024015a9",
+          "lastSyncedAt": "2026-12-12T17:37:45.345Z"
         }
       ]
     },
