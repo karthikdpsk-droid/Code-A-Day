@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T09:43:08.822Z",
+  "updatedAt": "2026-12-14T10:34:26.269Z",
   "problems": [
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "0766-toeplitz-matrix/",
+      "readmePath": "0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0766-toeplitz-matrix.java",
+          "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.java",
+          "sha": "25e0b178d94a3180b28f866e099b8460bc4d206b",
+          "lastSyncedAt": "2026-12-14T10:34:26.269Z"
+        }
+      ]
+    },
     {
       "frontendId": "1572",
       "title": "Matrix Diagonal Sum",
